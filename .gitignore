@@ -5,3 +5,4 @@ __pycache__/
 .streamlit/secrets.toml
 data/_latest_previous*
 data/_latest_staging*
+.claude/settings.local.json
