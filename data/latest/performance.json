@@ -1,11 +1,11 @@
 {
-  "snapshot_time": "2026-12-15T12:22:55",
+  "snapshot_time": "2026-12-16T07:39:00",
   "summary": {
-    "total_recommendations": 99,
+    "total_recommendations": 102,
     "completed_1m": 36,
     "date_range": {
       "first": "2026-04-21",
-      "last": "2026-12-15"
+      "last": "2026-12-16"
     }
   },
   "aggregate": {
@@ -603,7 +603,7 @@
         "contribution": 0.011624
       },
       "META": {
-        "picks": 6,
+        "picks": 7,
         "avg_return_1m": null,
         "contribution": 0.00908
       },
@@ -648,7 +648,7 @@
         "contribution": -0.002172
       },
       "AMAT": {
-        "picks": 6,
+        "picks": 7,
         "avg_return_1m": null,
         "contribution": -0.002253
       },
@@ -678,7 +678,7 @@
         "contribution": -0.108792
       },
       "TSM": {
-        "picks": 25,
+        "picks": 26,
         "avg_return_1m": 0.004969333333333335,
         "contribution": -0.120009
       }
