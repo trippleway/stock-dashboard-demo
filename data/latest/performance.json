@@ -1,37 +1,37 @@
 {
-  "snapshot_time": "2026-12-17T13:39:32",
+  "snapshot_time": "2026-12-18T13:39:44",
   "summary": {
-    "total_recommendations": 105,
-    "completed_1m": 39,
+    "total_recommendations": 108,
+    "completed_1m": 42,
     "date_range": {
       "first": "2026-04-21",
-      "last": "2026-12-17"
+      "last": "2026-12-18"
     }
   },
   "aggregate": {
-    "avg_return_1d": 0.0027708888888888896,
-    "avg_return_1w": 0.011810137931034482,
-    "avg_return_2w": 0.04057991666666667,
-    "avg_return_1m": 0.12326051282051281,
-    "median_return_1m": 0.024499,
-    "win_rate_1m": 0.5897435897435898,
-    "beat_spy_rate_1m": 0.5384615384615384,
-    "avg_alpha_1m": 0.11297553846153846,
-    "std_return_1m": 0.3422775381067451,
-    "sharpe_ratio_1m": 1.2475,
+    "avg_return_1d": 0.005832607843137255,
+    "avg_return_1w": 0.012683544444444445,
+    "avg_return_2w": 0.038812933333333334,
+    "avg_return_1m": 0.12060238095238096,
+    "median_return_1m": 0.036888000000000004,
+    "win_rate_1m": 0.5952380952380952,
+    "beat_spy_rate_1m": 0.5714285714285714,
+    "avg_alpha_1m": 0.11234904761904761,
+    "std_return_1m": 0.330144586492258,
+    "sharpe_ratio_1m": 1.2654,
     "max_return_1m": 1.017064,
     "max_loss_1m": -0.426613
   },
   "by_sector": {
     "ai_software": {
-      "count": 16,
-      "avg_return_1m": -0.0054773750000000005,
-      "win_rate_1m": 0.4375
+      "count": 18,
+      "avg_return_1m": 0.009877,
+      "win_rate_1m": 0.5
     },
     "semiconductor": {
-      "count": 23,
-      "avg_return_1m": 0.21281730434782603,
-      "win_rate_1m": 0.6956521739130435
+      "count": 24,
+      "avg_return_1m": 0.20364641666666664,
+      "win_rate_1m": 0.6666666666666666
     }
   },
   "by_month": [
@@ -58,20 +58,20 @@
     },
     {
       "month": "2026-11",
-      "picks": 12,
-      "avg_return_1m": -0.07863025,
-      "spy_return_1m": -0.05796583333333335,
-      "alpha": -0.02066441666666665
+      "picks": 15,
+      "avg_return_1m": -0.04569486666666667,
+      "spy_return_1m": -0.05000426666666668,
+      "alpha": 0.004309400000000012
     }
   ],
   "cumulative": {
-    "strategy_cumulative_return": 0.261477,
-    "spy_cumulative_return": -0.011263,
-    "outperformance": 0.27274,
-    "trading_days": 167,
+    "strategy_cumulative_return": 0.324575,
+    "spy_cumulative_return": 0.02139,
+    "outperformance": 0.303185,
+    "trading_days": 168,
     "date_range": {
       "start": "2026-04-21",
-      "end": "2026-12-16"
+      "end": "2026-12-17"
     },
     "strategy_equity_curve": [
       0.0,
@@ -240,7 +240,8 @@
       0.25548,
       0.220639,
       0.210262,
-      0.261477
+      0.261477,
+      0.324575
     ],
     "spy_equity_curve": [
       0.0,
@@ -409,7 +410,8 @@
       0.001718,
       -0.009445,
       -0.022029,
-      -0.011263
+      -0.011263,
+      0.02139
     ],
     "dates": [
       "2026-04-21",
@@ -578,7 +580,8 @@
       "2026-12-11",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ]
   },
   "concentration": {
@@ -586,113 +589,113 @@
       "MU": {
         "picks": 6,
         "avg_return_1m": 0.8632011666666667,
-        "contribution": 0.276853
+        "contribution": 0.290701
       },
       "WDC": {
         "picks": 3,
         "avg_return_1m": 0.13002766666666668,
-        "contribution": 0.047053
+        "contribution": 0.049406
       },
       "APP": {
         "picks": 8,
-        "avg_return_1m": 0.04699333333333333,
-        "contribution": 0.033696
+        "avg_return_1m": 0.0672925,
+        "contribution": 0.030528
       },
       "GOOGL": {
         "picks": 3,
         "avg_return_1m": -0.030847666666666666,
-        "contribution": 0.013104
+        "contribution": 0.013759
       },
       "NVDA": {
         "picks": 1,
         "avg_return_1m": -0.005891,
-        "contribution": 0.012013
+        "contribution": 0.012613
       },
       "META": {
         "picks": 8,
-        "avg_return_1m": null,
-        "contribution": 0.008643
+        "avg_return_1m": 0.137234,
+        "contribution": 0.007223
+      },
+      "LRCX": {
+        "picks": 12,
+        "avg_return_1m": -0.04999,
+        "contribution": 0.005973
       },
       "RDDT": {
         "picks": 8,
         "avg_return_1m": null,
-        "contribution": 0.007415
+        "contribution": 0.003676
       },
       "AMZN": {
         "picks": 1,
         "avg_return_1m": -0.052946,
-        "contribution": 0.002658
+        "contribution": 0.00279
       },
       "U": {
         "picks": 2,
         "avg_return_1m": -0.056353,
-        "contribution": 0.001376
-      },
-      "DIS": {
-        "picks": 3,
-        "avg_return_1m": null,
-        "contribution": 0.000823
-      },
-      "ESTC": {
-        "picks": 1,
-        "avg_return_1m": null,
-        "contribution": 0.00078
+        "contribution": 0.000839
       },
       "VRT": {
         "picks": 1,
         "avg_return_1m": null,
-        "contribution": 0.000449
-      },
-      "LRCX": {
-        "picks": 11,
-        "avg_return_1m": -0.04999,
-        "contribution": -0.000305
+        "contribution": 0.000487
       },
       "KLAC": {
         "picks": 1,
         "avg_return_1m": null,
-        "contribution": -0.00033
-      },
-      "ASML": {
-        "picks": 5,
-        "avg_return_1m": null,
-        "contribution": -0.000923
+        "contribution": 0.000136
       },
       "AMAT": {
         "picks": 8,
         "avg_return_1m": -0.129479,
-        "contribution": -0.003028
+        "contribution": -0.000378
+      },
+      "ASML": {
+        "picks": 6,
+        "avg_return_1m": null,
+        "contribution": -0.00095
+      },
+      "ESTC": {
+        "picks": 1,
+        "avg_return_1m": null,
+        "contribution": -0.000965
+      },
+      "DIS": {
+        "picks": 3,
+        "avg_return_1m": null,
+        "contribution": -0.002225
       },
       "INTU": {
         "picks": 1,
         "avg_return_1m": -0.198331,
-        "contribution": -0.0071
+        "contribution": -0.007456
       },
       "PATH": {
         "picks": 1,
         "avg_return_1m": -0.019481,
-        "contribution": -0.064059
+        "contribution": -0.067264
       },
       "SMCI": {
         "picks": 1,
         "avg_return_1m": -0.426613,
-        "contribution": -0.095082
+        "contribution": -0.099839
       },
       "MSFT": {
         "picks": 6,
         "avg_return_1m": 0.03183933333333333,
-        "contribution": -0.112432
+        "contribution": -0.118056
       },
       "TSM": {
-        "picks": 26,
-        "avg_return_1m": -0.0062518999999999995,
-        "contribution": -0.12475
+        "picks": 27,
+        "avg_return_1m": -0.006345727272727272,
+        "contribution": -0.121092
       }
     },
     "top_contributor": {
       "ticker": "MU",
-      "contribution": 0.276853,
-      "share_of_outperformance": 1.0151,
+      "contribution": 0.290701,
+      "share_of_outperformance": 0.9588,
       "picks": 6
     },
     "concentration_warning": "Performance is highly concentrated in one name, so the sample is a weak representation"
